@@ -1,0 +1,59 @@
+{
+    "products_list": [
+        {
+            "id": 1,
+            "title": "run",
+            "author": "valerie",
+            "category": "mystery",
+            "price": 10000,
+            "stock": 8,
+            "registration date": "24/11/25"
+        },
+        {
+            "id": 2,
+            "title": "i love you",
+            "author": "sebastian",
+            "category": "romance",
+            "price": 15000,
+            "stock": 15,
+            "registration date": "24/11/25"
+        },
+        {
+            "id": 3,
+            "title": "break",
+            "author": "angela",
+            "category": "melancholy",
+            "price": 40000,
+            "stock": 20,
+            "registration date": "24/11/25"
+        },
+        {
+            "id": 4,
+            "title": "crying woman",
+            "author": "carlos",
+            "category": "mystery",
+            "price": 20000,
+            "stock": 5,
+            "registration date": "24/11/25"
+        },
+        {
+            "id": 5,
+            "title": "the kitchen",
+            "author": "luis",
+            "category": "recets",
+            "price": 30000,
+            "stock": 12,
+            "registration date": "24/11/25"
+        }
+    ],
+    "sales": [
+        {
+            "client": "vale",
+            "product": "run",
+            "author": "valerie",
+            "quantity": 2,
+            "total": 20000,
+            "date": "24/11/25"
+        }
+    ]
+}
